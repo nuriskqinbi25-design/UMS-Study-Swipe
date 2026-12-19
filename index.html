@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UMS Study Swipe | Peer Tutoring & Pre-Loved Academic Marketplace</title>
+  <title>UMS Study Swipe | Peer Tutoring &amp; Pre-Loved Academic Marketplace</title>
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -101,7 +101,7 @@
       font-weight: 600;
     }
 
-    /* Print / Receipt styling */
+    /* Escrow status styling */
     .escrow-badge {
       background-color: #ECFDF5;
       border: 1px solid #A7F3D0;
@@ -111,20 +111,17 @@
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- Prototype Simulation Top Disclaimer Banner -->
-  <div class="bg-[#0F294A] text-white text-xs py-2 px-4 border-b border-slate-700">
+  <!-- Campus Community Utility Bar -->
+  <div class="bg-[#0F294A] text-white text-xs py-2 px-4 border-b border-slate-800">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2">
-        <span class="inline-flex items-center px-2 py-0.5 rounded bg-blue-500/20 text-blue-200 font-semibold border border-blue-400/30">PROTOTYPE SIMULATION</span>
-        <span>UMS Study Swipe — Dual-Role Educational E-Commerce Prototype (Student &amp; Tutor Perspectives).</span>
+      <div class="flex items-center gap-2 text-slate-200">
+        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+        <span>Universiti Malaysia Sabah (UMS) Peer Tutoring &amp; Sustainable Academic Exchange</span>
       </div>
-      <div class="flex flex-wrap items-center gap-3">
-        <span id="top-auth-status" class="text-slate-300">Not signed in</span>
-        <button onclick="quickDemoLogin('student')" id="quick-demo-student-btn" class="underline text-blue-300 hover:text-white font-medium cursor-pointer">
-          1-Click Demo Student
-        </button>
-        <button onclick="quickDemoLogin('tutor')" id="quick-demo-tutor-btn" class="underline text-emerald-300 hover:text-white font-medium cursor-pointer">
-          1-Click Demo Tutor
+      <div class="flex flex-wrap items-center gap-4">
+        <span id="top-auth-status" class="text-slate-300">Browsing as Guest</span>
+        <button onclick="navigateTo('account')" id="top-signin-link" class="text-blue-300 hover:text-white font-semibold cursor-pointer">
+          Sign In / Create Account
         </button>
       </div>
     </div>
@@ -135,7 +132,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16">
         <!-- Brand Logo -->
-        <button onclick="navigateTo('home')" class="flex items-center gap-2.5 text-left focus:outline-none group">
+        <button onclick="navigateTo('home')" class="flex items-center gap-2.5 text-left focus:outline-none group cursor-pointer">
           <div class="w-10 h-10 rounded-xl bg-[#0F294A] flex items-center justify-center text-white shadow-xs group-hover:bg-[#2563EB] transition-colors">
             <i data-lucide="graduation-cap" class="w-6 h-6"></i>
           </div>
@@ -148,18 +145,18 @@
           </div>
         </button>
 
-        <!-- Desktop Navigation Links (Role-Aware) -->
+        <!-- Desktop Navigation Links -->
         <nav id="desktop-nav-links" class="hidden xl:flex items-center gap-1" aria-label="Primary Navigation">
-          <button onclick="navigateTo('home')" data-nav="home" class="nav-link active px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors">Home</button>
-          <button onclick="navigateTo('tutors')" data-nav="tutors" class="nav-link student-only-nav px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors">Find Tutors</button>
-          <button onclick="navigateTo('marketplace')" data-nav="marketplace" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors">Marketplace</button>
-          <button onclick="navigateTo('donate')" data-nav="donate" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors">Donate &amp; Exchange</button>
-          <button onclick="navigateTo('portal')" data-nav="portal" class="nav-link student-only-nav px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors">Become a Tutor</button>
-          <button onclick="navigateTo('tutor-dashboard')" data-nav="tutor-dashboard" class="nav-link tutor-only-nav hidden px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors flex items-center gap-1.5">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link active px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer">Home</button>
+          <button onclick="navigateTo('tutors')" data-nav="tutors" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer">Find Tutors</button>
+          <button onclick="navigateTo('marketplace')" data-nav="marketplace" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer">Marketplace</button>
+          <button onclick="navigateTo('donate')" data-nav="donate" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer">Donate &amp; Exchange</button>
+          <button onclick="navigateTo('portal')" data-nav="portal" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer">Become a Tutor</button>
+          <button onclick="navigateTo('tutor-dashboard')" data-nav="tutor-dashboard" class="nav-link tutor-only-nav hidden px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors flex items-center gap-1.5 cursor-pointer">
             <span>Tutor Workspace</span>
             <span id="nav-tutor-req-badge" class="bg-emerald-100 text-[#16A34A] text-xs font-bold px-1.5 py-0.2 rounded-full">1</span>
           </button>
-          <button onclick="navigateTo('messages')" data-nav="messages" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors flex items-center gap-1.5">
+          <button onclick="navigateTo('messages')" data-nav="messages" class="nav-link px-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-slate-100 transition-colors flex items-center gap-1.5 cursor-pointer">
             <span>Messages</span>
             <span id="nav-msg-badge" class="bg-blue-100 text-[#2563EB] text-xs font-bold px-1.5 py-0.2 rounded-full">2</span>
           </button>
@@ -168,20 +165,20 @@
         <!-- Right Utility Actions (Cart, Account/Dashboard, Mobile Menu) -->
         <div class="flex items-center gap-2">
           <!-- Cart Button -->
-          <button onclick="navigateTo('cart')" data-nav="cart" class="nav-link relative p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors flex items-center gap-1.5" aria-label="Shopping Cart">
+          <button onclick="navigateTo('cart')" data-nav="cart" class="nav-link relative p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors flex items-center gap-1.5 cursor-pointer" aria-label="Shopping Cart">
             <i data-lucide="shopping-cart" class="w-5 h-5 text-[#0F294A]"></i>
             <span class="hidden sm:inline text-sm font-medium">Cart</span>
             <span id="nav-cart-count" class="bg-[#2563EB] text-white text-xs font-bold min-w-[20px] h-5 px-1.5 rounded-full flex items-center justify-center">0</span>
           </button>
 
           <!-- My Account / Role Dashboard Button -->
-          <button onclick="openRoleDashboard()" data-nav="account" id="nav-account-btn" class="nav-link px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm font-semibold text-[#0F294A] flex items-center gap-2 transition-colors">
+          <button onclick="openRoleDashboard()" data-nav="account" id="nav-account-btn" class="nav-link px-3.5 py-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm font-semibold text-[#0F294A] flex items-center gap-2 transition-colors cursor-pointer">
             <i data-lucide="user-check" class="w-4 h-4 text-[#2563EB]"></i>
-            <span id="nav-account-label">My Account</span>
+            <span id="nav-account-label">Sign In</span>
           </button>
 
           <!-- Mobile Hamburger Button -->
-          <button onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100" aria-label="Toggle Menu">
+          <button onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 cursor-pointer" aria-label="Toggle Menu">
             <i data-lucide="menu" class="w-6 h-6"></i>
           </button>
         </div>
@@ -191,14 +188,14 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1">
       <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav="home" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Home</button>
-      <button onclick="navigateTo('tutors'); toggleMobileMenu()" data-nav="tutors" class="nav-link student-only-nav w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Find Tutors</button>
-      <button onclick="navigateTo('tutor-dashboard'); toggleMobileMenu()" data-nav="tutor-dashboard" class="nav-link tutor-only-nav hidden w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-[#16A34A]">Tutor Dashboard &amp; Requests</button>
+      <button onclick="navigateTo('tutors'); toggleMobileMenu()" data-nav="tutors" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Find Tutors</button>
+      <button onclick="navigateTo('tutor-dashboard'); toggleMobileMenu()" data-nav="tutor-dashboard" class="nav-link tutor-only-nav hidden w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-[#16A34A]">Tutor Workspace &amp; Requests</button>
       <button onclick="navigateTo('marketplace'); toggleMobileMenu()" data-nav="marketplace" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Marketplace</button>
       <button onclick="navigateTo('donate'); toggleMobileMenu()" data-nav="donate" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Donate &amp; Exchange</button>
-      <button onclick="navigateTo('portal'); toggleMobileMenu()" data-nav="portal" class="nav-link student-only-nav w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Become a Tutor / Sell Item</button>
+      <button onclick="navigateTo('portal'); toggleMobileMenu()" data-nav="portal" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Become a Tutor / Sell Item</button>
       <button onclick="navigateTo('messages'); toggleMobileMenu()" data-nav="messages" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Messages</button>
       <button onclick="navigateTo('cart'); toggleMobileMenu()" data-nav="cart" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">Shopping Cart</button>
-      <button onclick="openRoleDashboard(); toggleMobileMenu()" data-nav="account" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">My Dashboard &amp; Account</button>
+      <button onclick="openRoleDashboard(); toggleMobileMenu()" data-nav="account" class="nav-link w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700">My Account &amp; Dashboard</button>
     </div>
   </header>
 
@@ -239,45 +236,46 @@
                   <span>Explore Marketplace</span>
                 </button>
               </div>
-              <!-- Research-grounded Value Pillars (No invented survey stats) -->
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-100">
+
+              <!-- Platform Value Pillars -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-5 border-t border-slate-100">
                 <div class="flex items-start gap-2.5">
-                  <div class="p-2 rounded-lg bg-blue-50 text-[#2563EB] mt-0.5">
+                  <div class="p-2 rounded-lg bg-blue-50 text-[#2563EB] mt-0.5 shrink-0">
                     <i data-lucide="users" class="w-4 h-4"></i>
                   </div>
                   <div>
                     <h2 class="text-xs font-bold text-[#0F294A] uppercase tracking-wide">Peer Tutoring</h2>
                     <p class="text-xs text-slate-500 mt-0.5">Free &amp; low-cost sessions (RM0–RM20/hr) across UMS faculties.</p>
                   </div>
-                    <h2 class="text-xs font-bold text-[#0F294A] uppercase tracking-wide">Sustainability</h2>
-                    <p class="text-xs text-slate-500 mt-0.5">RM0.00 donations &amp; peer item exchanges on campus.</p>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <div class="p-2 rounded-lg bg-blue-50 text-[#2563EB] mt-0.5 shrink-0">
+                    <i data-lucide="book-open" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <h2 class="text-xs font-bold text-[#0F294A] uppercase tracking-wide">Pre-Loved Gear</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Quality-checked textbooks, calculators &amp; study tools.</p>
                   </div>
                 </div>
-                <div class="bg-white border border-slate-200 rounded-xl p-4 space-y-2.5">
-                  <div class="flex items-center justify-between">
-                    <p class="text-xs font-semibold text-[#0F294A]">Dual-Role Usability Testing Mode</p>
-                    <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-50 text-[#2563EB]">Student + Tutor</span>
+                <div class="flex items-start gap-2.5">
+                  <div class="p-2 rounded-lg bg-green-50 text-[#16A34A] mt-0.5 shrink-0">
+                    <i data-lucide="leaf" class="w-4 h-4"></i>
                   </div>
-                  <p class="text-xs text-slate-500">Test the complete student booking &amp; tutor approval workflow with 1-click demo accounts.</p>
-                  <div class="grid grid-cols-2 gap-2 pt-1">
-                    <button type="button" onclick="quickDemoLogin('student')" class="px-3 py-2 rounded-lg bg-[#2563EB] hover:bg-blue-700 text-white text-xs font-semibold cursor-pointer">
-                      Login as Student
-                    </button>
-                    <button type="button" onclick="quickDemoLogin('tutor')" class="px-3 py-2 rounded-lg bg-[#16A34A] hover:bg-green-700 text-white text-xs font-semibold cursor-pointer">
-                      Login as Tutor
-                    </button>
+                  <div>
+                    <h2 class="text-xs font-bold text-[#0F294A] uppercase tracking-wide">Sustainability</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">RM0.00 donations &amp; peer item exchanges on campus.</p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- Right Summary Card (System Overview & Quick SUS Tester Guide) -->
+            <!-- Right Summary Card (Campus Trust & Student Member Access) -->
             <div class="lg:col-span-5">
               <div class="bg-[#F8FAFC] border border-slate-200 rounded-2xl p-6 shadow-xs space-y-5">
                 <div class="flex items-center justify-between border-b border-slate-200 pb-4">
                   <div>
                     <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Campus Trust &amp; Safety</span>
-                    <h2 class="text-lg font-bold text-[#0F294A] mt-0.5">Designed for UMS Students</h2>
+                    <h2 class="text-lg font-bold text-[#0F294A] mt-0.5">Built for the UMS Community</h2>
                   </div>
                   <div class="w-10 h-10 rounded-xl bg-green-100 text-[#16A34A] flex items-center justify-center">
                     <i data-lucide="badge-check" class="w-6 h-6"></i>
@@ -286,28 +284,28 @@
                 <ul class="space-y-3 text-sm text-slate-600">
                   <li class="flex items-start gap-2.5">
                     <i data-lucide="check-circle-2" class="w-4 h-4 text-[#16A34A] shrink-0 mt-0.5"></i>
-                    <span><strong>UMS Student Verification:</strong> Matriculation &amp; <code class="text-xs bg-white px-1.5 py-0.5 rounded border">@student.ums.edu.my</code> badge simulation.</span>
+                    <span><strong>UMS Student Verification:</strong> Matriculation number &amp; <code class="text-xs bg-white px-1.5 py-0.5 rounded border">@student.ums.edu.my</code> email validation.</span>
                   </li>
                   <li class="flex items-start gap-2.5">
                     <i data-lucide="check-circle-2" class="w-4 h-4 text-[#16A34A] shrink-0 mt-0.5"></i>
-                    <span><strong>Rule-Based AI Tutor Matching:</strong> Weighted multi-criteria scoring across subject, budget, schedule &amp; mode.</span>
+                    <span><strong>AI Smart Tutor Matching:</strong> Weighted multi-criteria scoring across subject, budget, schedule &amp; learning mode.</span>
                   </li>
                   <li class="flex items-start gap-2.5">
                     <i data-lucide="check-circle-2" class="w-4 h-4 text-[#16A34A] shrink-0 mt-0.5"></i>
-                    <span><strong>Convenient Meetup Points:</strong> Perpustakaan UMS, FKI, FPEP, Kolej Tun Mustapha &amp; UMS Labuan (UMSKAL).</span>
+                    <span><strong>Safe Campus Meetups:</strong> Perpustakaan UMS, FKI, FPEP, Kolej Tun Mustapha &amp; UMS Labuan (UMSKAL).</span>
                   </li>
                 </ul>
-                <div class="bg-white border border-slate-200 rounded-xl p-4 flex items-center justify-between gap-3">
+                <div class="bg-white border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
-                    <p class="text-xs font-semibold text-[#0F294A]">Usability Testing Mode</p>
-                    <p class="text-xs text-slate-500">Sign in instantly with pre-filled UMS demo credentials.</p>
+                    <p class="text-xs font-bold text-[#0F294A]">Join UMS Study Swipe</p>
+                    <p class="text-xs text-slate-500">Create an account to book tutors, list items, or become a peer tutor.</p>
                   </div>
-                  <div class="flex items-center gap-1.5 shrink-0">
-                    <button type="button" onclick="quickDemoLogin('student')" class="px-3 py-2 rounded-lg bg-[#2563EB] hover:bg-blue-700 text-white text-xs font-semibold cursor-pointer">
-                      Student Demo
+                  <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" onclick="navigateTo('account')" class="px-3.5 py-2 rounded-lg bg-[#0F294A] hover:bg-slate-800 text-white text-xs font-semibold cursor-pointer">
+                      Sign In
                     </button>
-                    <button type="button" onclick="quickDemoLogin('tutor')" class="px-3 py-2 rounded-lg bg-[#16A34A] hover:bg-green-700 text-white text-xs font-semibold cursor-pointer">
-                      Tutor Demo
+                    <button type="button" onclick="navigateTo('account'); setTimeout(() => document.getElementById('reg-name')?.focus(), 100)" class="px-3.5 py-2 rounded-lg bg-blue-50 hover:bg-blue-100 text-[#2563EB] border border-blue-200 text-xs font-semibold cursor-pointer">
+                      Create Account
                     </button>
                   </div>
                 </div>
@@ -330,11 +328,11 @@
                 <div class="flex flex-wrap items-center gap-2">
                   <h2 class="text-xl font-bold">AI Smart Tutor Match Assistant</h2>
                   <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-200 border border-blue-400/30">
-                    Rule-Based AI Matching Simulation
+                    Rule-Based Compatibility Engine
                   </span>
                 </div>
                 <p class="text-xs sm:text-sm text-slate-300 mt-1">
-                  Enter your academic requirements below. Our weighted compatibility engine evaluates subject (30%), budget (20%), availability (20%), mode (10%), qualification (10%), rating (5%), and experience (5%).
+                  Enter your academic requirements below. Our weighted algorithm evaluates subject (30%), budget (20%), availability (20%), mode (10%), qualification (10%), rating (5%), and experience (5%).
                 </p>
               </div>
             </div>
@@ -432,7 +430,7 @@
               <div class="flex items-end">
                 <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-[#2563EB] hover:bg-blue-700 text-white font-semibold text-sm shadow-xs flex items-center justify-center gap-2 transition-colors cursor-pointer">
                   <i data-lucide="sparkles" class="w-4 h-4"></i>
-                  <span>Run AI Match</span>
+                  <span>Find Best Matches</span>
                 </button>
               </div>
             </div>
@@ -513,108 +511,118 @@
     </section>
 
     <!-- ========================================================================
-         VIEW 8: MY ACCOUNT, DUAL-ROLE AUTHENTICATION & STUDENT DASHBOARD (FR-01 & FR-09)
+         VIEW 8: MY ACCOUNT, STANDARD AUTHENTICATION & STUDENT DASHBOARD (FR-01 & FR-09)
          ======================================================================== -->
     <section id="view-account" class="view-section">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <!-- Auth State Banner / Login-Register Panel (shown when logged out) -->
-        <div id="auth-forms-container" class="max-w-4xl mx-auto">
-          <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 mb-6 flex items-start gap-3 text-xs text-amber-900">
-            <i data-lucide="alert-triangle" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
-            <div>
-              <strong>Prototype Authentication Notice:</strong> Student &amp; Tutor verification and login are simulated locally for usability testing and are not connected to the live Universiti Malaysia Sabah (UMS) SMP/SSO database. Select your role below to access either the <strong>Student Dashboard</strong> or <strong>Tutor Dashboard</strong>.
-            </div>
+        <!-- Standard Sign In & Create Account Forms (shown when logged out) -->
+        <div id="auth-forms-container" class="max-w-4xl mx-auto space-y-6">
+          <div class="text-center max-w-xl mx-auto space-y-1.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">UMS Student &amp; Tutor Portal</span>
+            <h1 class="text-2xl sm:text-3xl font-bold text-[#0F294A]">Sign In or Create Your Campus Account</h1>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Browse tutors and products freely as a guest, or sign in with your UMS email to book sessions, manage listings, and track orders.
+            </p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- Dual-Role Login Form -->
-            <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs">
-              <h2 class="text-xl font-bold text-[#0F294A] mb-1">UMS Study Swipe Sign In</h2>
-              <p class="text-xs text-slate-500 mb-4">Choose your portal role and sign in with your UMS email or 1-click demo profile.</p>
+            <!-- Standard Sign In Form -->
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-xs flex flex-col justify-between">
+              <div>
+                <h2 class="text-xl font-bold text-[#0F294A] mb-1">Sign In</h2>
+                <p class="text-xs text-slate-500 mb-5">Access your student bookings, marketplace orders, or tutor workspace.</p>
 
-              <form onsubmit="handleUserLogin(event)" class="space-y-4">
-                <!-- Role Selection Pills -->
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1.5">Select Login Role *</label>
-                  <div class="grid grid-cols-2 gap-2.5">
-                    <label class="border border-slate-300 rounded-xl p-3 flex items-center gap-2 cursor-pointer has-[:checked]:border-[#2563EB] has-[:checked]:bg-blue-50/60">
-                      <input type="radio" name="login-role" value="student" checked onchange="prefillLoginRole('student')" class="text-[#2563EB]" />
-                      <div>
-                        <div class="text-xs font-bold text-[#0F294A]">Login as Student</div>
-                        <div class="text-[10px] text-slate-500">Find Tutors &amp; Shop</div>
-                      </div>
-                    </label>
-                    <label class="border border-slate-300 rounded-xl p-3 flex items-center gap-2 cursor-pointer has-[:checked]:border-[#16A34A] has-[:checked]:bg-green-50/60">
-                      <input type="radio" name="login-role" value="tutor" onchange="prefillLoginRole('tutor')" class="text-[#16A34A]" />
-                      <div>
-                        <div class="text-xs font-bold text-[#0F294A]">Login as Tutor</div>
-                        <div class="text-[10px] text-slate-500">Manage Slots &amp; Requests</div>
-                      </div>
-                    </label>
+                <form onsubmit="handleUserLogin(event)" class="space-y-4">
+                  <!-- Account Role Selector -->
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1.5">Sign In As *</label>
+                    <div class="grid grid-cols-2 gap-2.5">
+                      <label class="border border-slate-300 rounded-xl p-3 flex items-center gap-2.5 cursor-pointer has-[:checked]:border-[#2563EB] has-[:checked]:bg-blue-50/60">
+                        <input type="radio" name="login-role" value="student" checked class="text-[#2563EB]" />
+                        <div>
+                          <div class="text-xs font-bold text-[#0F294A]">Student</div>
+                          <div class="text-[10px] text-slate-500">Book &amp; Shop</div>
+                        </div>
+                      </label>
+                      <label class="border border-slate-300 rounded-xl p-3 flex items-center gap-2.5 cursor-pointer has-[:checked]:border-[#16A34A] has-[:checked]:bg-green-50/60">
+                        <input type="radio" name="login-role" value="tutor" class="text-[#16A34A]" />
+                        <div>
+                          <div class="text-xs font-bold text-[#0F294A]">Peer Tutor</div>
+                          <div class="text-[10px] text-slate-500">Manage Sessions</div>
+                        </div>
+                      </label>
+                    </div>
                   </div>
-                </div>
 
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">UMS University Email *</label>
-                  <input type="email" id="login-email" required value="bi22110482@student.ums.edu.my" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
-                </div>
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">Demo Password *</label>
-                  <input type="password" id="login-password" required value="DemoUMS2026" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
-                </div>
-                <div class="space-y-2 pt-1">
-                  <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-[#0F294A] hover:bg-slate-800 text-white font-semibold text-sm cursor-pointer">
-                    Sign In to Selected Dashboard
+                  <div>
+                    <label for="login-email" class="block text-xs font-semibold text-slate-700 mb-1">UMS University Email *</label>
+                    <input type="email" id="login-email" required placeholder="matric@student.ums.edu.my" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
+                  </div>
+                  <div>
+                    <label for="login-password" class="block text-xs font-semibold text-slate-700 mb-1">Password *</label>
+                    <input type="password" id="login-password" required placeholder="Enter your password" minlength="6" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
+                  </div>
+                  <button type="submit" class="w-full py-3 px-4 rounded-xl bg-[#0F294A] hover:bg-slate-800 text-white font-semibold text-sm transition-colors cursor-pointer">
+                    Sign In
                   </button>
-                  <div class="grid grid-cols-2 gap-2">
-                    <button type="button" onclick="quickDemoLogin('student')" class="py-2 px-3 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#2563EB] border border-blue-200 font-semibold text-xs cursor-pointer">
-                      1-Click Demo Student
-                    </button>
-                    <button type="button" onclick="quickDemoLogin('tutor')" class="py-2 px-3 rounded-xl bg-green-50 hover:bg-green-100 text-[#16A34A] border border-green-200 font-semibold text-xs cursor-pointer">
-                      1-Click Demo Tutor
-                    </button>
-                  </div>
-                </div>
-              </form>
+                </form>
+              </div>
+
+              <p class="text-[11px] text-slate-400 mt-5 pt-4 border-t border-slate-100">
+                Prototype Notice: Authentication is simulated locally using browser <code class="text-[10px]">localStorage</code> and is not connected to live UMS SMP servers.
+              </p>
             </div>
 
-            <!-- Dual-Role Registration Form -->
-            <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs">
-              <h2 class="text-xl font-bold text-[#0F294A] mb-1">Register New UMS Account</h2>
-              <p class="text-xs text-slate-500 mb-4">Verify your UMS identity as a Student learner or Peer Tutor.</p>
+            <!-- Create Account Form -->
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-xs">
+              <h2 class="text-xl font-bold text-[#0F294A] mb-1">Create Account</h2>
+              <p class="text-xs text-slate-500 mb-4">Register with your UMS matriculation details to receive a verified student badge.</p>
 
-              <form onsubmit="handleUserRegister(event)" class="space-y-3">
+              <form onsubmit="handleUserRegister(event)" class="space-y-3.5">
                 <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">Register Account Role *</label>
-                  <div class="grid grid-cols-2 gap-2">
-                    <label class="border border-slate-300 rounded-xl px-3 py-2 flex items-center gap-2 cursor-pointer has-[:checked]:border-[#2563EB] has-[:checked]:bg-blue-50/60">
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Account Role *</label>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <label class="border border-slate-300 rounded-xl px-3 py-2.5 flex items-center gap-2 cursor-pointer has-[:checked]:border-[#2563EB] has-[:checked]:bg-blue-50/60">
                       <input type="radio" name="reg-role" value="student" checked class="text-[#2563EB]" />
-                      <span class="text-xs font-bold text-[#0F294A]">Student Role</span>
+                      <span class="text-xs font-bold text-[#0F294A]">Student Account</span>
                     </label>
-                    <label class="border border-slate-300 rounded-xl px-3 py-2 flex items-center gap-2 cursor-pointer has-[:checked]:border-[#16A34A] has-[:checked]:bg-green-50/60">
+                    <label class="border border-slate-300 rounded-xl px-3 py-2.5 flex items-center gap-2 cursor-pointer has-[:checked]:border-[#16A34A] has-[:checked]:bg-green-50/60">
                       <input type="radio" name="reg-role" value="tutor" class="text-[#16A34A]" />
-                      <span class="text-xs font-bold text-[#0F294A]">Tutor Role</span>
+                      <span class="text-xs font-bold text-[#0F294A]">Tutor Account</span>
                     </label>
                   </div>
                 </div>
                 <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
-                  <input type="text" id="reg-name" required placeholder="e.g. Aina Sofea Binti Mazlan" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
+                  <label for="reg-name" class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+                  <input type="text" id="reg-name" required placeholder="e.g. Aina Sofea Binti Mazlan" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label for="reg-matric" class="block text-xs font-semibold text-slate-700 mb-1">Matriculation No. *</label>
+                    <input type="text" id="reg-matric" required placeholder="e.g. BI22110482" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm uppercase focus:border-[#2563EB] focus:outline-none" />
+                  </div>
+                  <div>
+                    <label for="reg-faculty" class="block text-xs font-semibold text-slate-700 mb-1">Faculty / Campus *</label>
+                    <select id="reg-faculty" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:border-[#2563EB] focus:outline-none">
+                      <option value="FKI (UMS Kota Kinabalu)">FKI (Kota Kinabalu)</option>
+                      <option value="FPEP (UMS Kota Kinabalu)">FPEP (Kota Kinabalu)</option>
+                      <option value="FKAL (UMS Labuan)">FKAL (UMSKAL)</option>
+                      <option value="FSSA (UMS Kota Kinabalu)">FSSA (Kota Kinabalu)</option>
+                      <option value="FKJ (UMS Kota Kinabalu)">FKJ (Kota Kinabalu)</option>
+                      <option value="FKSW (UMS Kota Kinabalu)">FKSW (Kota Kinabalu)</option>
+                    </select>
+                  </div>
                 </div>
                 <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">UMS Matriculation Number *</label>
-                  <input type="text" id="reg-matric" required placeholder="e.g. BI22110482 or BG23110199" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm uppercase focus:border-[#2563EB] focus:outline-none" />
+                  <label for="reg-email" class="block text-xs font-semibold text-slate-700 mb-1">UMS University Email *</label>
+                  <input type="email" id="reg-email" required placeholder="matric@student.ums.edu.my" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
                 </div>
                 <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">UMS University Email *</label>
-                  <input type="email" id="reg-email" required placeholder="matric@student.ums.edu.my" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
+                  <label for="reg-password" class="block text-xs font-semibold text-slate-700 mb-1">Password *</label>
+                  <input type="password" id="reg-password" required placeholder="Minimum 6 characters" minlength="6" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
                 </div>
-                <div>
-                  <label class="block text-xs font-semibold text-slate-700 mb-1">Create Simulation Password *</label>
-                  <input type="password" id="reg-password" required placeholder="Minimum 6 characters" minlength="6" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:border-[#2563EB] focus:outline-none" />
-                </div>
-                <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-[#2563EB] hover:bg-blue-700 text-white font-semibold text-sm cursor-pointer">
-                  Verify &amp; Create Account
+                <button type="submit" class="w-full py-3 px-4 rounded-xl bg-[#2563EB] hover:bg-blue-700 text-white font-semibold text-sm transition-colors cursor-pointer">
+                  Create Verified Account
                 </button>
               </form>
             </div>
@@ -631,18 +639,18 @@
               </div>
               <div>
                 <div class="flex flex-wrap items-center gap-2">
-                  <h1 id="dash-student-name" class="text-xl font-bold text-[#0F294A]">Ahmad Faris Bin Zulkifli</h1>
+                  <h1 id="dash-student-name" class="text-xl font-bold text-[#0F294A]">Student Member</h1>
                   <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-blue-100 text-[#2563EB] text-xs font-bold border border-blue-200">
                     <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
-                    <span>Student Role • Verified UMS</span>
+                    <span>Verified UMS Student</span>
                   </span>
                 </div>
-                <p id="dash-student-meta" class="text-xs text-slate-500 mt-1">Matric: BI22110482 • bi22110482@student.ums.edu.my • FKI UMS Kota Kinabalu</p>
+                <p id="dash-student-meta" class="text-xs text-slate-500 mt-1">Matric • Email • Faculty</p>
               </div>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-              <button onclick="quickDemoLogin('tutor')" class="px-3.5 py-2 rounded-xl bg-green-50 hover:bg-green-100 text-[#16A34A] border border-green-200 text-xs font-semibold cursor-pointer">
-                Switch to Tutor View
+              <button id="student-switch-tutor-btn" onclick="switchToTutorWorkspace()" class="px-3.5 py-2 rounded-xl bg-green-50 hover:bg-green-100 text-[#16A34A] border border-green-200 text-xs font-semibold cursor-pointer">
+                Open Tutor Workspace
               </button>
               <button onclick="handleUserLogout()" class="px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-semibold text-slate-700 cursor-pointer">
                 Sign Out
@@ -653,7 +661,7 @@
           <!-- Dashboard Activity Tabs -->
           <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
             <button onclick="switchDashboardTab('upcoming')" id="dash-tab-upcoming" class="px-4 py-2 rounded-xl text-xs font-bold bg-[#0F294A] text-white cursor-pointer">
-              Upcoming &amp; Past Tutoring Sessions
+              Tutoring Bookings
             </button>
             <button onclick="switchDashboardTab('orders')" id="dash-tab-orders" class="px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 cursor-pointer">
               Marketplace Purchases &amp; Escrow
@@ -688,7 +696,7 @@
     </section>
 
     <!-- ========================================================================
-         VIEW 9: DEDICATED TUTOR DASHBOARD (PROPOSED DUAL-ROLE EXTENSION)
+         VIEW 9: DEDICATED TUTOR DASHBOARD
          ======================================================================== -->
     <section id="view-tutor-dashboard" class="view-section">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
@@ -703,18 +711,18 @@
                 <h1 id="tutor-dash-name" class="text-xl font-bold text-[#0F294A]">Nur Aisyah Binti Rahman</h1>
                 <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-green-100 text-[#16A34A] text-xs font-bold border border-green-200">
                   <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
-                  <span>Tutor Role • Verified UMS Peer Tutor</span>
+                  <span>Verified UMS Peer Tutor</span>
                 </span>
               </div>
               <p id="tutor-dash-meta" class="text-xs text-slate-500 mt-1">FKI (Computing &amp; Informatics) • Rate: RM10/hr • AI Match Active</p>
             </div>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <button onclick="quickDemoLogin('student')" class="px-3.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#2563EB] border border-blue-200 text-xs font-semibold cursor-pointer">
-              Switch to Student View
+            <button onclick="switchToStudentDashboard()" class="px-3.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#2563EB] border border-blue-200 text-xs font-semibold cursor-pointer">
+              Switch to Student Dashboard
             </button>
             <button onclick="handleUserLogout()" class="px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-semibold text-slate-700 cursor-pointer">
-              Logout
+              Sign Out
             </button>
           </div>
         </div>
@@ -722,51 +730,42 @@
         <!-- Tutor Dashboard Navigation Tabs -->
         <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
           <button onclick="switchTutorDashTab('overview')" id="tdash-tab-overview" class="px-4 py-2 rounded-xl text-xs font-bold bg-[#0F294A] text-white cursor-pointer">
-            Dashboard Overview &amp; Requests
+            Overview &amp; Booking Requests
           </button>
           <button onclick="switchTutorDashTab('profile')" id="tdash-tab-profile" class="px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 cursor-pointer">
-            Edit Tutor Profile, Rates &amp; Slots
+            Edit Profile, Rates &amp; Slots
           </button>
           <button onclick="switchTutorDashTab('sessions')" id="tdash-tab-sessions" class="px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 cursor-pointer">
             Upcoming &amp; Completed Sessions
           </button>
           <button onclick="switchTutorDashTab('earnings')" id="tdash-tab-earnings" class="px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 cursor-pointer">
-            Earnings &amp; Payment History
+            Earnings &amp; Escrow Ledger
           </button>
           <button onclick="switchTutorDashTab('settings')" id="tdash-tab-settings" class="px-4 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 cursor-pointer">
-            Notifications &amp; Account Settings
+            Notifications &amp; Settings
           </button>
         </div>
 
         <!-- PANEL 1: DASHBOARD OVERVIEW & INCOMING BOOKING REQUESTS -->
         <div id="tdash-panel-overview" class="space-y-6">
-          <!-- KPI Metric Cards -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="tutor-kpi-cards">
-            <!-- Populated dynamically -->
-          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="tutor-kpi-cards"></div>
 
-          <!-- Incoming Student Booking Requests -->
           <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
               <div>
                 <h2 class="text-lg font-bold text-[#0F294A]">Incoming Student Booking Requests</h2>
-                <p class="text-xs text-slate-500">Review and accept or reject student tutoring requests. Accepted requests unlock student payment checkout.</p>
+                <p class="text-xs text-slate-500">Review and accept or reject student tutoring requests. Accepted requests unlock student escrow payment.</p>
               </div>
-              <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-purple-50 text-purple-700 border border-purple-200">
-                Live Sync with Student Dashboard
+              <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-blue-50 text-[#2563EB] border border-blue-200">
+                Real-Time Booking Queue
               </span>
             </div>
-            <div id="tutor-pending-requests-list" class="space-y-3">
-              <!-- Populated dynamically -->
-            </div>
+            <div id="tutor-pending-requests-list" class="space-y-3"></div>
           </div>
 
-          <!-- Recent Tutor Notifications Preview -->
           <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-3">
-            <h3 class="text-base font-bold text-[#0F294A]">Recent Activity &amp; System Notifications</h3>
-            <div id="tutor-overview-notifications" class="space-y-2">
-              <!-- Populated dynamically -->
-            </div>
+            <h3 class="text-base font-bold text-[#0F294A]">Recent Activity &amp; Notifications</h3>
+            <div id="tutor-overview-notifications" class="space-y-2"></div>
           </div>
         </div>
 
@@ -776,7 +775,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
               <div>
                 <h2 class="text-xl font-bold text-[#0F294A]">Manage Tutor Profile, Subjects, Rates &amp; Availability</h2>
-                <p class="text-xs text-slate-500 mt-0.5">Changes saved here immediately update your public listing and the AI Smart Tutor Match Assistant.</p>
+                <p class="text-xs text-slate-500 mt-0.5">Changes saved here immediately update your public directory card and AI Smart Tutor Match ranking.</p>
               </div>
               <span class="px-2.5 py-1 rounded-lg bg-green-50 text-[#16A34A] text-xs font-bold border border-green-200">
                 AI Match Sync Enabled
@@ -879,16 +878,12 @@
         <div id="tdash-panel-sessions" class="hidden space-y-6">
           <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4">
             <h2 class="text-lg font-bold text-[#0F294A]">Upcoming Confirmed Tutoring Sessions</h2>
-            <div id="tutor-upcoming-sessions-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <!-- Populated dynamically -->
-            </div>
+            <div id="tutor-upcoming-sessions-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
           </div>
 
           <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4">
             <h2 class="text-lg font-bold text-[#0F294A]">Completed Tutoring History &amp; Student Feedback</h2>
-            <div id="tutor-completed-sessions-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <!-- Populated dynamically -->
-            </div>
+            <div id="tutor-completed-sessions-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
           </div>
         </div>
 
@@ -898,13 +893,11 @@
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
               <div>
                 <h2 class="text-lg font-bold text-[#0F294A]">Tutor Earnings &amp; Campus Escrow Ledger</h2>
-                <p class="text-xs text-slate-500">Track student payments held in campus escrow and released payouts upon session completion (Simulated).</p>
+                <p class="text-xs text-slate-500">Track student payments held in campus escrow and released upon session completion (Simulated).</p>
               </div>
-              <span class="px-3 py-1 rounded-full bg-green-100 text-[#16A34A] text-xs font-bold">0% Platform Commission for UMS Tutors</span>
+              <span class="px-3 py-1 rounded-full bg-green-100 text-[#16A34A] text-xs font-bold">0% Platform Fee for UMS Students</span>
             </div>
-            <div id="tutor-earnings-list" class="space-y-3">
-              <!-- Populated dynamically -->
-            </div>
+            <div id="tutor-earnings-list" class="space-y-3"></div>
           </div>
         </div>
 
@@ -912,28 +905,26 @@
         <div id="tdash-panel-settings" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
           <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4">
             <h2 class="text-lg font-bold text-[#0F294A]">All Tutor Notifications</h2>
-            <div id="tutor-all-notifications" class="space-y-2.5">
-              <!-- Populated dynamically -->
-            </div>
+            <div id="tutor-all-notifications" class="space-y-2.5"></div>
           </div>
 
           <div class="lg:col-span-5 bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4 h-fit">
-            <h2 class="text-lg font-bold text-[#0F294A]">Tutor Account Settings</h2>
+            <h2 class="text-lg font-bold text-[#0F294A]">Account &amp; Payout Preferences</h2>
             <div class="space-y-3 text-xs text-slate-600">
               <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                <div class="font-bold text-[#0F294A]">Active Profile Status</div>
-                <p class="mt-0.5">Visible in Find Tutors &amp; AI Smart Tutor Match Assistant</p>
+                <div class="font-bold text-[#0F294A]">Directory Visibility</div>
+                <p class="mt-0.5">Active in Find Tutors &amp; AI Smart Tutor Match Assistant</p>
               </div>
               <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                <div class="font-bold text-[#0F294A]">Simulated Payout Method</div>
-                <p class="mt-0.5">DuitNow Instant Transfer (Linked to UMS Matric ID)</p>
+                <div class="font-bold text-[#0F294A]">Simulated Payout Channel</div>
+                <p class="mt-0.5">DuitNow Instant Transfer (Simulated UMS Campus Escrow)</p>
               </div>
               <div class="pt-2 flex flex-col gap-2">
-                <button onclick="quickDemoLogin('student')" class="w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#2563EB] font-semibold cursor-pointer">
-                  Switch to Student Role Account
+                <button onclick="switchToStudentDashboard()" class="w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#2563EB] font-semibold cursor-pointer">
+                  Switch to Student Dashboard
                 </button>
                 <button onclick="handleUserLogout()" class="w-full py-2.5 px-4 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 font-semibold cursor-pointer">
-                  Sign Out of Tutor Portal
+                  Sign Out
                 </button>
               </div>
             </div>
@@ -943,7 +934,7 @@
     </section>
 
     <!-- ========================================================================
-         VIEW 2: FIND TUTORS DIRECTORY (FR-03)
+         VIEW 2: FIND TUTORS DIRECTORY (FR-03) — Open to Visitors & Students
          ======================================================================== -->
     <section id="view-tutors" class="view-section">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
@@ -951,7 +942,7 @@
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Peer Tutoring Directory</span>
             <h1 class="text-2xl sm:text-3xl font-bold text-[#0F294A] mt-0.5">Find Verified UMS Peer Tutors</h1>
-            <p class="text-sm text-slate-600">Filter by subject, faculty, hourly budget, learning mode, rating, or schedule.</p>
+            <p class="text-sm text-slate-600">Browse and filter peer tutors by subject, faculty, hourly budget, learning mode, rating, or schedule.</p>
           </div>
           <button onclick="resetTutorFilters()" class="self-start px-4 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-xs font-semibold text-[#0F294A] cursor-pointer">
             Reset Filters
@@ -1019,7 +1010,7 @@
     </section>
 
     <!-- ========================================================================
-         VIEW 3: PRE-LOVED ACADEMIC MARKETPLACE (FR-06)
+         VIEW 3: PRE-LOVED ACADEMIC MARKETPLACE (FR-06) — Open to Visitors & Students
          ======================================================================== -->
     <section id="view-marketplace" class="view-section">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
@@ -1152,9 +1143,22 @@
          ======================================================================== -->
     <section id="view-portal" class="view-section">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Campus Contributor Portal</span>
-          <h1 class="text-2xl sm:text-3xl font-bold text-[#0F294A] mt-0.5">Become a Peer Tutor or List an Academic Item</h1>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Campus Contributor Portal</span>
+            <h1 class="text-2xl sm:text-3xl font-bold text-[#0F294A] mt-0.5">Become a Peer Tutor or List an Academic Item</h1>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Registered UMS students can offer peer tutoring sessions or sell pre-loved study essentials.</p>
+          </div>
+        </div>
+
+        <!-- Sign-in prompt if browsing as guest -->
+        <div id="portal-guest-notice" class="hidden bg-blue-50 border border-blue-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="text-xs text-[#0F294A]">
+            <strong>Account Required to Publish:</strong> Please sign in or create a UMS student account to publish a tutor profile or marketplace listing.
+          </div>
+          <button onclick="navigateTo('account')" class="px-4 py-2 rounded-xl bg-[#2563EB] text-white text-xs font-bold shrink-0 cursor-pointer">
+            Sign In / Create Account
+          </button>
         </div>
 
         <div class="inline-flex p-1 rounded-xl bg-slate-200/70 gap-1">
@@ -1237,12 +1241,16 @@
             </select>
           </div>
           <div class="sm:col-span-2">
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Available Time Slots (Comma-separated) *</label>
+            <input type="text" id="new-tutor-slots" required value="Wed 8:00 PM, Sat 10:00 AM" placeholder="e.g. Mon 8:00 PM, Wed 8:00 PM, Sat 10:00 AM" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div class="sm:col-span-2">
             <label class="block text-xs font-semibold text-slate-700 mb-1">Short Academic Biography *</label>
             <textarea id="new-tutor-bio" rows="3" required placeholder="List course codes, CGPA highlights, and teaching style..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
           </div>
           <div class="sm:col-span-2">
             <button type="submit" class="px-6 py-3 rounded-xl bg-[#2563EB] hover:bg-blue-700 text-white text-xs font-bold cursor-pointer">
-              Publish Tutor Profile
+              Publish Tutor Profile &amp; Open Workspace
             </button>
           </div>
         </form>
@@ -1302,13 +1310,13 @@
     </section>
 
     <!-- ========================================================================
-         VIEW 6: DIRECT MESSAGING SIMULATION
+         VIEW 6: DIRECT MESSAGING
          ======================================================================== -->
     <section id="view-messages" class="view-section">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-4">
         <div class="bg-blue-50 border border-blue-200 rounded-xl p-3 text-xs text-[#0F294A] flex items-center gap-2">
           <i data-lucide="info" class="w-4 h-4 text-[#2563EB] shrink-0"></i>
-          <span><strong>Simulated Campus Messaging:</strong> Messages are saved locally in this browser session. Multi-user real-time chat is simulated without an external WebSocket server.</span>
+          <span><strong>Campus Direct Messages:</strong> Messages are persisted locally in browser <code class="text-[11px]">localStorage</code>. Real-time multi-user server messaging is simulated in this prototype.</span>
         </div>
 
         <div class="bg-white border border-slate-200 rounded-2xl shadow-xs overflow-hidden grid grid-cols-1 md:grid-cols-12 min-h-[460px]">
@@ -1351,7 +1359,7 @@
                 <select id="checkout-location" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs bg-white"></select>
               </div>
               <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Simulated Payment Method *</label>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Payment Method (Simulated) *</label>
                 <div class="grid grid-cols-2 gap-2">
                   <label class="border border-slate-300 rounded-xl p-2.5 flex items-center gap-2 text-xs font-semibold cursor-pointer has-[:checked]:border-[#2563EB] has-[:checked]:bg-blue-50">
                     <input type="radio" name="payment-method" value="FPX Online Banking" checked />
@@ -1381,9 +1389,9 @@
             </div>
 
             <button id="checkout-submit-btn" onclick="processSimulatedCheckout()" class="w-full py-3 px-4 rounded-xl bg-[#2563EB] hover:bg-blue-700 disabled:bg-slate-300 text-white text-xs font-bold cursor-pointer">
-              Complete Simulated Escrow Checkout
+              Confirm &amp; Pay via Campus Escrow
             </button>
-            <p class="text-[11px] text-slate-400 text-center">Prototype simulation only — no real bank credentials requested.</p>
+            <p class="text-[11px] text-slate-400 text-center">Simulated payment flow — no real banking credentials are collected or processed.</p>
           </div>
         </div>
       </div>
@@ -1392,10 +1400,8 @@
   </main>
 
   <!-- ==========================================================================
-       MODALS (Tutor Profile & Booking, Product Details, Exchange Request, Payment Receipt, Review)
+       MODAL CONTAINER
        ========================================================================== -->
-
-  <!-- Modal Backdrop -->
   <div id="modal-backdrop" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4 overflow-y-auto">
     <div id="modal-content-box" class="bg-white rounded-2xl max-w-2xl w-full shadow-xl border border-slate-200 overflow-hidden my-8">
       <!-- Dynamic modal content injected here -->
@@ -1417,9 +1423,6 @@
           <p class="text-xs text-slate-400 leading-relaxed">
             An AI-assisted peer tutoring and pre-loved academic marketplace built for Universiti Malaysia Sabah students across Kota Kinabalu and Labuan campuses.
           </p>
-          <p class="text-[11px] text-slate-400">
-            Educational Prototype • System Usability Scale (SUS) Evaluation Ready
-          </p>
         </div>
 
         <!-- Quick Links -->
@@ -1440,7 +1443,7 @@
             <li><button onclick="navigateTo('portal')" class="hover:text-white cursor-pointer">Become a Peer Tutor</button></li>
             <li><button onclick="navigateTo('portal'); setTimeout(() => switchPortalTab('seller'), 50)" class="hover:text-white cursor-pointer">Sell Pre-Loved Study Items</button></li>
             <li><button onclick="navigateTo('messages')" class="hover:text-white cursor-pointer">Campus Direct Messages</button></li>
-            <li><button onclick="navigateTo('account')" class="hover:text-white cursor-pointer">My Bookings &amp; Escrow Orders</button></li>
+            <li><button onclick="openRoleDashboard()" class="hover:text-white cursor-pointer">My Account &amp; Orders</button></li>
           </ul>
         </div>
 
@@ -1458,21 +1461,21 @@
             </li>
             <li class="flex items-center gap-2">
               <i data-lucide="mail" class="w-4 h-4 text-blue-400 shrink-0"></i>
-              <span>support@studyswipe-ums.edu.my (Demo)</span>
+              <span>support@studyswipe-ums.edu.my</span>
             </li>
           </ul>
         </div>
       </div>
 
       <div class="border-t border-slate-800 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-        <p>© 2026 UMS Study Swipe Prototype. Created for Universiti Malaysia Sabah Academic Project.</p>
-        <p>All profiles, transactions &amp; messages use fictional demonstration data.</p>
+        <p>© 2026 UMS Study Swipe. Universiti Malaysia Sabah Academic Project.</p>
+        <p>Prototype Disclosure: Authentication, escrow payments, and messaging are simulated locally via <code class="text-[11px]">localStorage</code>.</p>
       </div>
     </div>
   </footer>
 
   <!-- ==========================================================================
-       DATA.JS — Structured Fictional Tutor, Product & Donation Datasets (16+ each)
+       DATA.JS — Structured Tutor, Product & Donation Datasets (16+ each)
        ========================================================================== -->
   <script>
     const INITIAL_TUTORS = [
@@ -2032,16 +2035,17 @@
     // 1. STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
     // ==========================================================================
     const STORAGE_KEYS = {
-      USER: 'ums_ss_user_v2',
-      TUTORS: 'ums_ss_tutors_v2',
-      PRODUCTS: 'ums_ss_products_v2',
-      DONATIONS: 'ums_ss_donations_v2',
-      CART: 'ums_ss_cart_v2',
-      BOOKINGS: 'ums_ss_bookings_v2',
-      ORDERS: 'ums_ss_orders_v2',
-      DONATION_HISTORY: 'ums_ss_donation_hist_v2',
-      MESSAGES: 'ums_ss_messages_v2',
-      TUTOR_NOTIFS: 'ums_ss_tutor_notifs_v2'
+      USER: 'ums_ss_user_v3',
+      ACCOUNTS: 'ums_ss_accounts_v3',
+      TUTORS: 'ums_ss_tutors_v3',
+      PRODUCTS: 'ums_ss_products_v3',
+      DONATIONS: 'ums_ss_donations_v3',
+      CART: 'ums_ss_cart_v3',
+      BOOKINGS: 'ums_ss_bookings_v3',
+      ORDERS: 'ums_ss_orders_v3',
+      DONATION_HISTORY: 'ums_ss_donation_hist_v3',
+      MESSAGES: 'ums_ss_messages_v3',
+      TUTOR_NOTIFS: 'ums_ss_tutor_notifs_v3'
     };
 
     function loadState(key, fallback) {
@@ -2064,6 +2068,7 @@
 
     let appState = {
       currentUser: loadState(STORAGE_KEYS.USER, null),
+      registeredAccounts: loadState(STORAGE_KEYS.ACCOUNTS, []),
       tutors: loadState(STORAGE_KEYS.TUTORS, INITIAL_TUTORS),
       products: loadState(STORAGE_KEYS.PRODUCTS, INITIAL_PRODUCTS),
       donations: loadState(STORAGE_KEYS.DONATIONS, INITIAL_DONATIONS),
@@ -2218,6 +2223,7 @@
       if (viewName === 'tutors') renderTutorDirectory();
       if (viewName === 'marketplace') renderMarketplace();
       if (viewName === 'donate') renderDonationHub();
+      if (viewName === 'portal') updatePortalAccessState();
       if (viewName === 'messages') renderMessages();
       if (viewName === 'cart') renderCart();
       if (viewName === 'account') renderStudentDashboard();
@@ -2226,98 +2232,147 @@
     }
 
     function openRoleDashboard() {
-      if (appState.currentUser && appState.currentUser.role === 'tutor') {
+      if (!appState.currentUser) {
+        navigateTo('account');
+        return;
+      }
+      if (appState.currentUser.activeView === 'tutor' && appState.currentUser.tutorId) {
         navigateTo('tutor-dashboard');
       } else {
         navigateTo('account');
       }
     }
 
-    // ==========================================================================
-    // 3. FR-01: DUAL-ROLE AUTHENTICATION & VERIFICATION (STUDENT & TUTOR)
-    // ==========================================================================
-    function prefillLoginRole(role) {
-      const emailInput = document.getElementById('login-email');
-      if (!emailInput) return;
-      emailInput.value = role === 'tutor'
-        ? 'nur.aisyah@student.ums.edu.my'
-        : 'bi22110482@student.ums.edu.my';
-    }
-
-    function quickDemoLogin(role = 'student') {
-      if (role === 'tutor') {
-        const defaultTutor = appState.tutors.find(t => t.id === 'TUT-01') || appState.tutors[0];
-        appState.currentUser = {
-          role: 'tutor',
-          tutorId: defaultTutor.id,
-          name: defaultTutor.name,
-          matric: 'BI21110105',
-          email: 'nur.aisyah@student.ums.edu.my',
-          faculty: defaultTutor.faculty,
-          verified: true
-        };
-        saveState(STORAGE_KEYS.USER, appState.currentUser);
-        updateAuthUI();
-        navigateTo('tutor-dashboard');
-        showToast('Signed In as Peer Tutor', `Welcome back, ${defaultTutor.name}!`);
-      } else {
-        appState.currentUser = {
-          role: 'student',
-          name: 'Ahmad Faris Bin Zulkifli',
-          matric: 'BI22110482',
-          email: 'bi22110482@student.ums.edu.my',
-          faculty: 'FKI UMS Kota Kinabalu',
-          verified: true
-        };
-        saveState(STORAGE_KEYS.USER, appState.currentUser);
-        updateAuthUI();
+    function switchToTutorWorkspace() {
+      if (!appState.currentUser) {
         navigateTo('account');
-        showToast('Signed In as Student', 'Welcome back, Ahmad Faris! Verified UMS Student badge active.');
+        return;
       }
+      if (!appState.currentUser.tutorId) {
+        navigateTo('portal');
+        switchPortalTab('tutor');
+        showToast('Complete Tutor Profile', 'Register your subject expertise and hourly rate to open your Tutor Workspace.', 'info');
+        return;
+      }
+      appState.currentUser.activeView = 'tutor';
+      saveState(STORAGE_KEYS.USER, appState.currentUser);
+      updateAuthUI();
+      navigateTo('tutor-dashboard');
     }
 
+    function switchToStudentDashboard() {
+      if (!appState.currentUser) {
+        navigateTo('account');
+        return;
+      }
+      appState.currentUser.activeView = 'student';
+      saveState(STORAGE_KEYS.USER, appState.currentUser);
+      updateAuthUI();
+      navigateTo('account');
+    }
+
+    // ==========================================================================
+    // 3. FR-01: STANDARD AUTHENTICATION & ACCOUNT REGISTRATION
+    // ==========================================================================
     function handleUserLogin(e) {
       e.preventDefault();
       const roleRadio = document.querySelector('input[name="login-role"]:checked');
       const role = roleRadio ? roleRadio.value : 'student';
-      const email = document.getElementById('login-email').value.trim();
+      const email = document.getElementById('login-email').value.trim().toLowerCase();
 
-      if (!email.toLowerCase().includes('@')) {
-        showToast('Invalid Email', 'Please enter a valid UMS student email address.', 'error');
+      if (!email.includes('@')) {
+        showToast('Invalid Email', 'Please enter a valid UMS university email address.', 'error');
         return;
       }
 
-      if (role === 'tutor') {
-        const matchedTutor = appState.tutors.find(t => t.id === 'TUT-01') || appState.tutors[0];
+      // Check if user previously registered an account in localStorage
+      const existingAcc = appState.registeredAccounts.find(acc => acc.email === email);
+
+      if (existingAcc) {
+        // If logging in as tutor and user doesn't have a tutor profile yet, link or create one
+        if (role === 'tutor' && !existingAcc.tutorId) {
+          const newTutorId = 'TUT-' + String(appState.tutors.length + 1).padStart(2, '0');
+          const tutorProfile = {
+            id: newTutorId,
+            name: existingAcc.name,
+            faculty: existingAcc.faculty || 'FKI (Computing & Informatics)',
+            subject: 'Information Technology and Programming',
+            hourlyRate: 10,
+            availability: 'Weekday Evening',
+            slots: ['Mon 8:00 PM', 'Thu 8:00 PM'],
+            mode: 'Both',
+            qualification: 'Final Year',
+            experience: 1,
+            rating: 5.0,
+            reviewsCount: 1,
+            bio: `Verified UMS Peer Tutor (${existingAcc.matric}). Available for course revision and lab guidance.`
+          };
+          appState.tutors.unshift(tutorProfile);
+          saveState(STORAGE_KEYS.TUTORS, appState.tutors);
+          existingAcc.tutorId = newTutorId;
+          saveState(STORAGE_KEYS.ACCOUNTS, appState.registeredAccounts);
+        }
+
         appState.currentUser = {
-          role: 'tutor',
-          tutorId: matchedTutor.id,
-          name: matchedTutor.name,
-          matric: 'BI21110105',
-          email: email,
-          faculty: matchedTutor.faculty,
-          verified: true
+          ...existingAcc,
+          role: role,
+          activeView: role
         };
-        saveState(STORAGE_KEYS.USER, appState.currentUser);
-        updateAuthUI();
-        navigateTo('tutor-dashboard');
-        showToast('Tutor Login Successful', `Redirected to Tutor Dashboard (${matchedTutor.name}).`);
       } else {
-        const displayName = email.startsWith('bi22110482')
-          ? 'Ahmad Faris Bin Zulkifli'
-          : email.split('@')[0].replace(/[._]/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+        // Derive profile from UMS email address
+        const derivedName = email.split('@')[0]
+          .replace(/[._]/g, ' ')
+          .replace(/\b\w/g, c => c.toUpperCase());
+        const derivedMatric = email.split('@')[0].toUpperCase();
+
+        let tutorId = null;
+        if (role === 'tutor') {
+          const existingTutor = appState.tutors.find(t => t.name.toLowerCase() === derivedName.toLowerCase());
+          if (existingTutor) {
+            tutorId = existingTutor.id;
+          } else {
+            tutorId = 'TUT-' + String(appState.tutors.length + 1).padStart(2, '0');
+            appState.tutors.unshift({
+              id: tutorId,
+              name: derivedName,
+              faculty: 'FKI (Computing & Informatics)',
+              subject: 'Information Technology and Programming',
+              hourlyRate: 10,
+              availability: 'Weekday Evening',
+              slots: ['Mon 8:00 PM', 'Wed 8:00 PM'],
+              mode: 'Both',
+              qualification: 'Final Year',
+              experience: 1,
+              rating: 5.0,
+              reviewsCount: 1,
+              bio: `Verified UMS Peer Tutor (${derivedMatric}).`
+            });
+            saveState(STORAGE_KEYS.TUTORS, appState.tutors);
+          }
+        }
+
         appState.currentUser = {
-          role: 'student',
-          name: displayName,
-          matric: email.split('@')[0].toUpperCase(),
+          role: role,
+          activeView: role,
+          tutorId: tutorId,
+          name: derivedName,
+          matric: derivedMatric,
           email: email,
           faculty: 'UMS Kota Kinabalu',
           verified: true
         };
-        saveState(STORAGE_KEYS.USER, appState.currentUser);
-        updateAuthUI();
+      }
+
+      saveState(STORAGE_KEYS.USER, appState.currentUser);
+      updateAuthUI();
+      renderHomePreviews();
+
+      if (role === 'tutor') {
+        navigateTo('tutor-dashboard');
+        showToast('Signed In', `Welcome back, ${appState.currentUser.name}!`);
+      } else {
         navigateTo('account');
-        showToast('Student Login Successful', `Welcome, ${displayName}!`);
+        showToast('Signed In', `Welcome back, ${appState.currentUser.name}!`);
       }
     }
 
@@ -2327,19 +2382,21 @@
       const role = roleRadio ? roleRadio.value : 'student';
       const name = document.getElementById('reg-name').value.trim();
       const matric = document.getElementById('reg-matric').value.trim().toUpperCase();
+      const faculty = document.getElementById('reg-faculty').value;
       const email = document.getElementById('reg-email').value.trim().toLowerCase();
 
       if (!email.endsWith('ums.edu.my')) {
-        showToast('UMS Email Required', 'Please use a valid @student.ums.edu.my email for verification.', 'error');
+        showToast('UMS Email Required', 'Please register with a valid @student.ums.edu.my email address.', 'error');
         return;
       }
 
+      let tutorId = null;
       if (role === 'tutor') {
-        const newTutorId = 'TUT-' + String(appState.tutors.length + 1).padStart(2, '0');
+        tutorId = 'TUT-' + String(appState.tutors.length + 1).padStart(2, '0');
         const newTutorObj = {
-          id: newTutorId,
+          id: tutorId,
           name: name,
-          faculty: 'FKI (Computing & Informatics)',
+          faculty: faculty.includes('FKAL') ? 'FKAL (Labuan International Finance)' : 'FKI (Computing & Informatics)',
           subject: 'Information Technology and Programming',
           hourlyRate: 10,
           availability: 'Weekday Evening',
@@ -2349,37 +2406,38 @@
           experience: 1,
           rating: 5.0,
           reviewsCount: 1,
-          bio: `Verified UMS Peer Tutor (${matric}). Ready to guide fellow students.`
+          bio: `Verified UMS Peer Tutor (${matric}). Ready to assist fellow students.`
         };
         appState.tutors.unshift(newTutorObj);
         saveState(STORAGE_KEYS.TUTORS, appState.tutors);
+      }
 
-        appState.currentUser = {
-          role: 'tutor',
-          tutorId: newTutorId,
-          name,
-          matric,
-          email,
-          faculty: newTutorObj.faculty,
-          verified: true
-        };
-        saveState(STORAGE_KEYS.USER, appState.currentUser);
-        updateAuthUI();
+      const newUser = {
+        role: role,
+        activeView: role,
+        tutorId: tutorId,
+        name: name,
+        matric: matric,
+        email: email,
+        faculty: faculty,
+        verified: true
+      };
+
+      appState.registeredAccounts = appState.registeredAccounts.filter(a => a.email !== email);
+      appState.registeredAccounts.push(newUser);
+      saveState(STORAGE_KEYS.ACCOUNTS, appState.registeredAccounts);
+
+      appState.currentUser = newUser;
+      saveState(STORAGE_KEYS.USER, appState.currentUser);
+      updateAuthUI();
+      renderHomePreviews();
+
+      if (role === 'tutor') {
         navigateTo('tutor-dashboard');
-        showToast('Tutor Account Verified!', 'Your Tutor Profile & Dashboard are ready.');
+        showToast('Tutor Account Created', `Welcome, ${name}! Customize your subjects and rates below.`);
       } else {
-        appState.currentUser = {
-          role: 'student',
-          name,
-          matric,
-          email,
-          faculty: 'Verified UMS Campus Student',
-          verified: true
-        };
-        saveState(STORAGE_KEYS.USER, appState.currentUser);
-        updateAuthUI();
         navigateTo('account');
-        showToast('Student Account Verified!', `Welcome to UMS Study Swipe, ${name}!`);
+        showToast('Account Created', `Welcome to UMS Study Swipe, ${name}!`);
       }
     }
 
@@ -2387,46 +2445,71 @@
       appState.currentUser = null;
       saveState(STORAGE_KEYS.USER, null);
       updateAuthUI();
-      navigateTo('account');
-      showToast('Signed Out', 'You have logged out. Select Student or Tutor to sign back in.', 'info');
+      navigateTo('home');
+      showToast('Signed Out', 'You are now browsing as a guest.', 'info');
     }
 
     function updateAuthUI() {
       const user = appState.currentUser;
       const topStatus = document.getElementById('top-auth-status');
+      const topSigninLink = document.getElementById('top-signin-link');
       const navLabel = document.getElementById('nav-account-label');
       const authForms = document.getElementById('auth-forms-container');
       const studentDash = document.getElementById('student-dashboard-container');
-
-      const studentNavs = document.querySelectorAll('.student-only-nav');
       const tutorNavs = document.querySelectorAll('.tutor-only-nav');
+      const switchTutorBtn = document.getElementById('student-switch-tutor-btn');
 
       if (!user) {
-        if (topStatus) topStatus.textContent = 'Not signed in';
-        if (navLabel) navLabel.textContent = 'My Account';
+        if (topStatus) topStatus.textContent = 'Browsing as Guest';
+        if (topSigninLink) {
+          topSigninLink.textContent = 'Sign In / Create Account';
+          topSigninLink.onclick = () => navigateTo('account');
+        }
+        if (navLabel) navLabel.textContent = 'Sign In';
         if (authForms) authForms.classList.remove('hidden');
         if (studentDash) studentDash.classList.add('hidden');
-        studentNavs.forEach(el => el.classList.remove('hidden'));
         tutorNavs.forEach(el => el.classList.add('hidden'));
         return;
       }
 
-      if (user.role === 'tutor') {
-        if (topStatus) topStatus.innerHTML = `<span class="text-emerald-300 font-semibold">● Tutor: ${user.name}</span>`;
-        if (navLabel) navLabel.textContent = 'Tutor Dashboard';
-        studentNavs.forEach(el => el.classList.add('hidden'));
+      if (topStatus) {
+        topStatus.innerHTML = `<span class="text-emerald-300 font-semibold">● ${user.name} (${user.matric})</span>`;
+      }
+      if (topSigninLink) {
+        topSigninLink.textContent = 'Sign Out';
+        topSigninLink.onclick = () => handleUserLogout();
+      }
+
+      if (user.tutorId) {
         tutorNavs.forEach(el => el.classList.remove('hidden'));
+        if (switchTutorBtn) switchTutorBtn.textContent = 'Open Tutor Workspace';
+      } else {
+        tutorNavs.forEach(el => el.classList.add('hidden'));
+        if (switchTutorBtn) switchTutorBtn.textContent = 'Become a Peer Tutor';
+      }
+
+      if (user.activeView === 'tutor' && user.tutorId) {
+        if (navLabel) navLabel.textContent = 'Tutor Workspace';
         renderTutorDashboard();
       } else {
-        if (topStatus) topStatus.innerHTML = `<span class="text-blue-300 font-semibold">● Student: ${user.name} (${user.matric})</span>`;
-        if (navLabel) navLabel.textContent = 'Student Dashboard';
-        studentNavs.forEach(el => el.classList.remove('hidden'));
-        tutorNavs.forEach(el => el.classList.add('hidden'));
+        if (navLabel) navLabel.textContent = 'My Dashboard';
         if (authForms) authForms.classList.add('hidden');
         if (studentDash) studentDash.classList.remove('hidden');
         renderStudentDashboard();
       }
       updateTutorRequestBadge();
+    }
+
+    function updatePortalAccessState() {
+      const user = appState.currentUser;
+      const guestNotice = document.getElementById('portal-guest-notice');
+      if (guestNotice) {
+        guestNotice.classList.toggle('hidden', Boolean(user));
+      }
+      if (user) {
+        const nameInput = document.getElementById('new-tutor-name');
+        if (nameInput && !nameInput.value) nameInput.value = user.name;
+      }
     }
 
     function updateTutorRequestBadge() {
@@ -2518,7 +2601,6 @@
         minExperience: parseInt(document.getElementById('ai-experience').value, 10)
       };
 
-      // Exclude tutors who do not teach the requested subject or exceed max budget
       const eligible = appState.tutors.filter(
         t => t.subject === prefs.subject && t.hourlyRate <= prefs.maxBudget
       );
@@ -2633,10 +2715,10 @@
           </div>
           <div class="grid grid-cols-2 gap-2 pt-2 border-t border-slate-100">
             <button onclick="openTutorBookingModal('${t.id}')" class="py-2 px-3 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-semibold text-[#0F294A] cursor-pointer">
-              Profile
+              View Profile
             </button>
             <button onclick="openTutorBookingModal('${t.id}')" class="py-2 px-3 rounded-xl bg-[#2563EB] hover:bg-blue-700 text-xs font-semibold text-white cursor-pointer">
-              Book
+              Book Session
             </button>
           </div>
         </div>
@@ -2699,6 +2781,8 @@
         ? `<option value="Online (Google Meet)">Online (Google Meet)</option><option value="Face-to-Face (Perpustakaan UMS)">Face-to-Face (Perpustakaan UMS)</option>`
         : `<option value="${tutor.mode}">${tutor.mode}</option>`;
 
+      const isSignedIn = Boolean(appState.currentUser);
+
       openModal(`
         <div class="p-6 space-y-5">
           <div class="flex items-start justify-between gap-3 border-b border-slate-200 pb-4">
@@ -2718,6 +2802,17 @@
             <div><strong>Hourly Rate:</strong> ${tutor.hourlyRate === 0 ? 'FREE (RM 0.00)' : `RM ${tutor.hourlyRate.toFixed(2)} / hour`}</div>
             <p class="text-slate-600 pt-1 leading-relaxed">${tutor.bio}</p>
           </div>
+
+          ${!isSignedIn ? `
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="text-xs text-[#0F294A]">
+                <strong>Sign In to Book:</strong> Please sign in or create a UMS student account to submit a tutoring request.
+              </div>
+              <button type="button" onclick="closeModal(); navigateTo('account');" class="px-4 py-2 rounded-xl bg-[#2563EB] text-white text-xs font-bold shrink-0 cursor-pointer">
+                Sign In / Register
+              </button>
+            </div>
+          ` : ''}
 
           <form onsubmit="confirmTutorBooking(event, '${tutor.id}')" class="space-y-4">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -2761,6 +2856,13 @@
 
     function confirmTutorBooking(e, tutorId) {
       e.preventDefault();
+      if (!appState.currentUser) {
+        closeModal();
+        navigateTo('account');
+        showToast('Sign In Required', 'Please sign in or create an account to book a tutoring session.', 'info');
+        return;
+      }
+
       const tutor = appState.tutors.find(t => t.id === tutorId);
       if (!tutor) return;
 
@@ -2779,9 +2881,7 @@
       }
 
       const totalPrice = tutor.hourlyRate * hours;
-      const studentLabel = appState.currentUser && appState.currentUser.role === 'student'
-        ? `${appState.currentUser.name} (${appState.currentUser.matric})`
-        : 'Ahmad Faris Bin Zulkifli (BI22110482)';
+      const studentLabel = `${appState.currentUser.name} (${appState.currentUser.matric})`;
 
       const newBooking = {
         id: 'BK-2026-' + Math.floor(200 + Math.random() * 799),
@@ -2816,8 +2916,8 @@
       showToast(
         'Tutoring Request Submitted!',
         totalPrice === 0
-          ? `Free session with ${tutor.name} (${slot}) confirmed in My Account.`
-          : `Request sent to ${tutor.name}. Once accepted by the tutor, proceed to payment in My Account.`
+          ? `Free session with ${tutor.name} (${slot}) confirmed in My Dashboard.`
+          : `Request sent to ${tutor.name}. Once accepted, proceed to payment in My Dashboard.`
       );
     }
 
@@ -2969,10 +3069,10 @@
     }
 
     // ==========================================================================
-    // TUTOR DASHBOARD LOGIC (DUAL-ROLE WORKSPACE)
+    // TUTOR WORKSPACE LOGIC
     // ==========================================================================
     function getActiveTutorProfile() {
-      if (appState.currentUser && appState.currentUser.role === 'tutor' && appState.currentUser.tutorId) {
+      if (appState.currentUser && appState.currentUser.tutorId) {
         return appState.tutors.find(t => t.id === appState.currentUser.tutorId) || appState.tutors[0];
       }
       return appState.tutors[0];
@@ -3003,7 +3103,6 @@
       if (nameEl) nameEl.textContent = tutor.name;
       if (metaEl) metaEl.textContent = `${tutor.faculty} • Rate: ${tutor.hourlyRate === 0 ? 'FREE (RM0)' : `RM${tutor.hourlyRate}/hr`} • Rating: ★ ${tutor.rating.toFixed(1)}`;
 
-      // Prefill edit profile form
       if (document.getElementById('tdash-edit-name')) {
         document.getElementById('tdash-edit-name').value = tutor.name;
         document.getElementById('tdash-edit-faculty').value = tutor.faculty;
@@ -3024,7 +3123,6 @@
       const completedSessions = myBookings.filter(b => b.status === 'Completed');
       const totalEarned = completedSessions.reduce((sum, b) => sum + b.price, 0);
 
-      // Render KPIs
       const kpiBox = document.getElementById('tutor-kpi-cards');
       if (kpiBox) {
         kpiBox.innerHTML = `
@@ -3047,7 +3145,6 @@
         `;
       }
 
-      // Render Pending Booking Requests
       const reqList = document.getElementById('tutor-pending-requests-list');
       if (reqList) {
         reqList.innerHTML = pendingReqs.length === 0
@@ -3075,7 +3172,6 @@
             `).join('');
       }
 
-      // Render Upcoming & Completed Sessions
       const upList = document.getElementById('tutor-upcoming-sessions-list');
       if (upList) {
         upList.innerHTML = upcomingSessions.length === 0
@@ -3112,7 +3208,6 @@
             `).join('');
       }
 
-      // Render Earnings Ledger
       const earnList = document.getElementById('tutor-earnings-list');
       if (earnList) {
         earnList.innerHTML = myBookings.length === 0
@@ -3130,7 +3225,6 @@
             `).join('');
       }
 
-      // Render Notifications
       const notifHtml = appState.tutorNotifications.map(n => `
         <div class="p-3 rounded-xl border ${n.unread ? 'border-blue-200 bg-blue-50/50' : 'border-slate-200 bg-white'} text-xs">
           <div class="flex justify-between font-bold text-[#0F294A]">
@@ -3195,9 +3289,8 @@
       tutor.slots = parsedSlots.length ? parsedSlots : ['Mon 8:00 PM', 'Thu 8:00 PM'];
       tutor.bio = document.getElementById('tdash-edit-bio').value.trim();
 
-      if (appState.currentUser && appState.currentUser.role === 'tutor') {
+      if (appState.currentUser) {
         appState.currentUser.name = tutor.name;
-        appState.currentUser.faculty = tutor.faculty;
         saveState(STORAGE_KEYS.USER, appState.currentUser);
       }
 
@@ -3269,6 +3362,12 @@
     }
 
     function claimDonationItem(donationId) {
+      if (!appState.currentUser) {
+        navigateTo('account');
+        showToast('Sign In Required', 'Please sign in or create a UMS account to claim donated items.', 'info');
+        return;
+      }
+
       const item = appState.donations.find(d => d.id === donationId);
       if (!item || item.claimed) return;
 
@@ -3291,6 +3390,12 @@
     }
 
     function openExchangeModal(donationId) {
+      if (!appState.currentUser) {
+        navigateTo('account');
+        showToast('Sign In Required', 'Please sign in or create a UMS account to request an item exchange.', 'info');
+        return;
+      }
+
       const item = appState.donations.find(d => d.id === donationId);
       if (!item) return;
 
@@ -3343,13 +3448,19 @@
 
     function handleDonateItemSubmit(e) {
       e.preventDefault();
+      if (!appState.currentUser) {
+        navigateTo('account');
+        showToast('Sign In Required', 'Please sign in or create an account to list a donation or exchange item.', 'info');
+        return;
+      }
+
       const newDonation = {
         id: 'DON-' + String(appState.donations.length + 1).padStart(2, '0'),
         name: document.getElementById('don-item-name').value.trim(),
         type: document.getElementById('don-item-type').value,
         category: document.getElementById('don-item-category').value,
         condition: document.getElementById('don-item-condition').value,
-        owner: appState.currentUser ? appState.currentUser.name : 'Ahmad Faris (FKI)',
+        owner: `${appState.currentUser.name} (${appState.currentUser.matric})`,
         location: document.getElementById('don-item-location').value,
         swapWish: document.getElementById('don-item-swap-wish').value.trim() || 'Free Donation — Open to all UMS students',
         description: document.getElementById('don-item-desc').value.trim(),
@@ -3381,8 +3492,18 @@
 
     function handleNewTutorSubmit(e) {
       e.preventDefault();
+      if (!appState.currentUser) {
+        navigateTo('account');
+        showToast('Sign In Required', 'Please sign in or create an account first to register as a peer tutor.', 'info');
+        return;
+      }
+
+      const slotsRaw = document.getElementById('new-tutor-slots').value || '';
+      const parsedSlots = slotsRaw.split(',').map(s => s.trim()).filter(Boolean);
+
+      const newTutorId = 'TUT-' + String(appState.tutors.length + 1).padStart(2, '0');
       const newTutor = {
-        id: 'TUT-' + String(appState.tutors.length + 1).padStart(2, '0'),
+        id: newTutorId,
         name: document.getElementById('new-tutor-name').value.trim(),
         faculty: document.getElementById('new-tutor-faculty').value,
         subject: document.getElementById('new-tutor-subject').value,
@@ -3390,7 +3511,7 @@
         experience: parseInt(document.getElementById('new-tutor-exp').value, 10),
         hourlyRate: parseFloat(document.getElementById('new-tutor-rate').value),
         availability: document.getElementById('new-tutor-avail').value,
-        slots: ['Wed 8:00 PM', 'Sat 10:00 AM'],
+        slots: parsedSlots.length ? parsedSlots : ['Wed 8:00 PM', 'Sat 10:00 AM'],
         mode: document.getElementById('new-tutor-mode').value,
         rating: 5.0,
         reviewsCount: 1,
@@ -3399,11 +3520,17 @@
 
       appState.tutors.unshift(newTutor);
       saveState(STORAGE_KEYS.TUTORS, appState.tutors);
+
+      appState.currentUser.tutorId = newTutorId;
+      appState.currentUser.activeView = 'tutor';
+      saveState(STORAGE_KEYS.USER, appState.currentUser);
+
       e.target.reset();
+      updateAuthUI();
       renderHomePreviews();
       handleAiTutorMatch();
-      navigateTo('tutors');
-      showToast('Peer Tutor Profile Published!', `${newTutor.name} is now listed in Find Tutors & AI Match.`);
+      navigateTo('tutor-dashboard');
+      showToast('Peer Tutor Profile Published!', `${newTutor.name} is now active in Find Tutors & your Tutor Workspace.`);
     }
 
     function previewProductUpload(event) {
@@ -3420,13 +3547,19 @@
 
     function handleNewProductSubmit(e) {
       e.preventDefault();
+      if (!appState.currentUser) {
+        navigateTo('account');
+        showToast('Sign In Required', 'Please sign in or create an account to publish a marketplace listing.', 'info');
+        return;
+      }
+
       const newProd = {
         id: 'PRD-' + String(appState.products.length + 1).padStart(2, '0'),
         name: document.getElementById('new-prod-name').value.trim(),
         category: document.getElementById('new-prod-category').value,
         price: parseFloat(document.getElementById('new-prod-price').value),
         condition: document.getElementById('new-prod-condition').value,
-        seller: appState.currentUser ? appState.currentUser.name : 'Ahmad Faris (FKI)',
+        seller: `${appState.currentUser.name} (${appState.currentUser.matric})`,
         sellerRating: 5.0,
         location: document.getElementById('new-prod-location').value.trim(),
         description: document.getElementById('new-prod-desc').value.trim(),
@@ -3444,7 +3577,7 @@
     }
 
     // ==========================================================================
-    // 9. DIRECT MESSAGING SIMULATION & SHOPPING CART / CHECKOUT (FR-08)
+    // 9. DIRECT MESSAGING & SHOPPING CART / CHECKOUT (FR-08)
     // ==========================================================================
     function startDirectChatWith(partnerName, partnerRole) {
       closeModal();
@@ -3512,8 +3645,8 @@
       active.messages.push({ sender: 'me', text, time: 'Just now' });
       active.messages.push({
         sender: 'partner',
-        text: 'Thanks for reaching out! That works well for me—see you on campus or online.',
-        time: 'Auto-Reply (Demo)'
+        text: 'Thanks for your message! That schedule works well—see you at the campus meetup point or online link.',
+        time: 'Automated Peer Reply'
       });
       saveState(STORAGE_KEYS.MESSAGES, appState.threads);
       input.value = '';
@@ -3601,12 +3734,17 @@
     function processSimulatedCheckout() {
       if (appState.cart.length === 0) return;
 
+      if (!appState.currentUser) {
+        navigateTo('account');
+        showToast('Sign In Required', 'Please sign in or create an account to complete checkout.', 'info');
+        return;
+      }
+
       const campus = document.getElementById('checkout-campus').value;
       const location = document.getElementById('checkout-location').value;
       const paymentMethod = document.querySelector('input[name="payment-method"]:checked').value;
       const total = appState.cart.reduce((sum, item) => sum + item.price * item.qty, 0);
 
-      // Update any paid tutoring sessions in bookings
       appState.cart.forEach(c => {
         if (c.type === 'tutoring') {
           const bk = appState.bookings.find(b => b.id === c.refId);
@@ -3638,12 +3776,12 @@
       openModal(`
         <div class="p-6 text-center space-y-4">
           <div class="w-12 h-12 rounded-full bg-green-100 text-[#16A34A] flex items-center justify-center mx-auto font-bold text-xl">✓</div>
-          <h2 class="text-xl font-bold text-[#0F294A]">Simulated Escrow Payment Confirmed!</h2>
+          <h2 class="text-xl font-bold text-[#0F294A]">Order Confirmed &amp; Escrow Protected</h2>
           <p class="text-xs text-slate-600">
-            Order <strong>${newOrder.id}</strong> (RM ${total.toFixed(2)} via ${paymentMethod}) is now protected under UMS Campus Escrow for meetup at <strong>${location}</strong>.
+            Order <strong>${newOrder.id}</strong> (RM ${total.toFixed(2)} via ${paymentMethod}) is protected under simulated UMS Campus Escrow for meetup at <strong>${location}</strong>.
           </p>
           <button onclick="closeModal(); navigateTo('account');" class="px-5 py-2.5 rounded-xl bg-[#0F294A] text-white text-xs font-bold cursor-pointer">
-            View in My Dashboard
+            View Order in Dashboard
           </button>
         </div>
       `);
@@ -3667,7 +3805,7 @@
 
     function renderStudentDashboard() {
       const user = appState.currentUser;
-      if (user && user.role === 'student') {
+      if (user) {
         const initials = user.name.split(' ').slice(0, 2).map(n => n[0]).join('').toUpperCase();
         document.getElementById('dash-avatar-initials').textContent = initials;
         document.getElementById('dash-student-name').textContent = user.name;
